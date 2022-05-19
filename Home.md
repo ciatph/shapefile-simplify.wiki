@@ -2,6 +2,6 @@
 
 Welcome to the shapefile-simplify wiki!
 
-## References
+### References
 
 [Shapefile Preparation for Mapbox Tileset Upload](https://github.com/ciatph/ciatph.github.io/issues/33)
