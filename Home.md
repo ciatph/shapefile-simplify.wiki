@@ -1,4 +1,4 @@
-## shapefile-simplify
+# shapefile-simplify
 
 Welcome to the shapefile-simplify wiki!
 
